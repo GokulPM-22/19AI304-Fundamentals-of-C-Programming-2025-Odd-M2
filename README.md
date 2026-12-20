@@ -102,12 +102,7 @@ int main()
     return 0;
 }
 # Output:
-Enter marks in Math: 76
-Enter marks in Science: 70
-Enter marks in English: 90
-
-Average Marks = 78.67
-Grade = B
+<img width="307" height="167" alt="image" src="https://github.com/user-attachments/assets/a3e06ce9-4837-4060-bc09-8b8ec5a24f66" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
