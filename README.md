@@ -152,17 +152,8 @@ int main()
     return 0;
 }
 # Output:
-Multiplication Table of 15
-15 x 1 = 15
-15 x 2 = 30
-15 x 3 = 45
-15 x 4 = 60
-15 x 5 = 75
-15 x 6 = 90
-15 x 7 = 105
-15 x 8 = 120
-15 x 9 = 135
-15 x 10 = 150
+<img width="312" height="305" alt="2 exp 2" src="https://github.com/user-attachments/assets/5722d5a8-716b-4874-b5d7-fd3cff1301ec" />
+
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -245,8 +236,7 @@ int main()
     return 0;
 }
 # Output:
-Enter a number: 1
-1 is not a prime number.
+<img width="267" height="57" alt="2 exp 3" src="https://github.com/user-attachments/assets/9ec33238-0fe1-46c8-a3e6-7f597b8b8844" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -332,7 +322,8 @@ int main()
     return 0;
 }
 # Output:
-Enter the value of n: 5
+<img width="260" height="180" alt="2 exp 5" src="https://github.com/user-attachments/assets/a6e790c4-0067-4228-bccc-ba58e6a68147" />
+
 12345
 2   4
 3   3
@@ -420,15 +411,7 @@ int main()
     return 0;
 }
 # Output:
-0
-707
-67076
-5670765
-456707654
-34567076543
-2345670765432
-123456707654321
-
+<img width="221" height="230" alt="2 exp 4" src="https://github.com/user-attachments/assets/0051835c-bc13-493d-9eb6-9195302cebc7" />
 
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
