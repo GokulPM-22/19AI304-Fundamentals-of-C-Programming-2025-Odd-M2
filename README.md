@@ -56,7 +56,59 @@
 ### Step 11:
   Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    float math, science, english;
+    float average;
+
+    printf("Enter marks in Math: ");
+    scanf("%f", &math);
+
+    printf("Enter marks in Science: ");
+    scanf("%f", &science);
+
+    printf("Enter marks in English: ");
+    scanf("%f", &english);
+
+    average = (math + science + english) / 3.0f;
+
+    printf("\nAverage Marks = %.2f\n", average);
+
+    if (average >= 90.0f)
+    {
+        printf("Grade = A\n");
+    }
+    else
+    {
+        if (average >= 75.0f)
+        {
+            printf("Grade = B\n");
+        }
+        else
+        {
+            if (average >= 50.0f)
+            {
+                printf("Grade = C\n");
+            }
+            else
+            {
+                printf("Grade = F\n");
+            }
+        }
+    }
+
+    return 0;
+}
 # Output:
+Enter marks in Math: 76
+Enter marks in Science: 70
+Enter marks in English: 90
+
+Average Marks = 78.67
+Grade = B
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -88,7 +140,35 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
 
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int number = 15;
+    int i;
+
+    printf("Multiplication Table of %d\n", number);
+
+    for (i = 1; i <= 10; i++)
+    {
+        printf("%d x %d = %d\n", number, i, number * i);
+    }
+
+    return 0;
+}
 # Output:
+Multiplication Table of 15
+15 x 1 = 15
+15 x 2 = 30
+15 x 3 = 45
+15 x 4 = 60
+15 x 5 = 75
+15 x 6 = 90
+15 x 7 = 105
+15 x 8 = 120
+15 x 9 = 135
+15 x 10 = 150
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
